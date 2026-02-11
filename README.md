@@ -9,9 +9,9 @@ Diabetic retinopathy is a leading cause of preventable blindness if left undetec
 The system is designed as a smartphone app that can be used by trained nurses or volunteers to perform retinal screenings. Patients look into the smartphone camera through a low-cost lens attachment (e.g., a 3D-printed holder), enabling fundus-style retinal imaging without large commercial devices.
 
 Such a setup has the potential to:
-Lower screening costs
-Enable mobile or home-based screenings
-Increase access in underresourced or remote areas
+* Lower screening costs
+* Enable mobile or home-based screenings
+* Increase access in underresourced or remote areas
 
 The app does not provide a medical diagnosis. Instead, it identifies potential risk and encourages patients to seek follow-up care from medical professionals for confirmatory testing and treatment.
 
